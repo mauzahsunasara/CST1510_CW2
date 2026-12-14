@@ -1,0 +1,3 @@
+REQUIREMENTS = [openai, sqlite3, pathlib, pandas, streamlit, bcrypt, numpy, os, requests]
+for lib in REQUIREMENTS:
+    print(lib)
