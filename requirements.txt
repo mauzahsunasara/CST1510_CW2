@@ -1,5 +1,4 @@
 openai
-sqlite3
 pathlib
 pandas
 streamlit
