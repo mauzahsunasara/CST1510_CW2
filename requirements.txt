@@ -1,8 +1,6 @@
 openai
-pathlib
 pandas
 streamlit
 bcrypt
 numpy
-os
 requests
